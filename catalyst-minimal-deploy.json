@@ -1,0 +1,72 @@
+{
+  "name": "CMS_SSPower",
+  "version": "1.0.0",
+  "targets": {
+    "client": {
+      "type": "react",
+      "path": "./app"
+    }
+  },
+  "functions": {
+    "targets": [
+      "cms_function",
+      "auth_function"
+    ],
+    "ignore": [
+      "**/node_modules/**",
+      "**/package-lock.json",
+      "**/test/**",
+      "**/tests/**",
+      "**/*.test.js",
+      "**/*.spec.js",
+      "**/coverage/**",
+      "**/.git/**",
+      "**/logs/**",
+      "**/*.log",
+      "**/catalyst-debug.log",
+      "**/catalyst-minimal.json",
+      "**/.DS_Store",
+      "**/Thumbs.db",
+      "**/*.tmp",
+      "**/*.temp",
+      "**/dist/**",
+      "**/build/**",
+      "**/.vscode/**",
+      "**/.idea/**",
+      "**/cache/**",
+      "**/tmp/**",
+      "**/temp/**",
+      "**/*.cache",
+      "**/*.lock",
+      "**/yarn.lock",
+      "**/pnpm-lock.yaml",
+      "**/.build/**",
+      "**/coverage/**",
+      "**/docs/**",
+      "**/examples/**",
+      "**/samples/**",
+      "**/*.md",
+      "**/*.txt",
+      "**/*.json.bak",
+      "**/*.js.map",
+      "**/*.css.map"
+    ],
+    "source": "functions"
+  },
+  "client": {
+    "source": "app",
+    "plugin": "zcatalyst-cli-plugin-react",
+    "ignore": [
+      "**/node_modules/**",
+      "**/package-lock.json",
+      "**/test/**",
+      "**/tests/**",
+      "**/*.test.js",
+      "**/*.spec.js",
+      "**/coverage/**",
+      "**/.git/**",
+      "**/logs/**",
+      "**/*.log"
+    ]
+  }
+}

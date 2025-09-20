@@ -1,0 +1,65 @@
+{
+  "name": "CMS_SSPower",
+  "version": "1.0.0",
+  "targets": {
+    "client": {
+      "type": "react",
+      "path": "./app"
+    }
+  },
+  "functions": {
+    "targets": [
+      "cms_function",
+      "candidate_function",
+      "contract_function",
+      "contracters_function",
+      "criticalincident_function",
+      "department_function",
+      "designation_function",
+      "ehs_function",
+      "ehsviolation_function",
+      "getattendancelist",
+      "getuserrole_function",
+      "organization_function",
+      "payment_function",
+      "reports_function",
+      "shift_function",
+      "shiftmap_function",
+      "statutoryregisters_function",
+      "syncuserroles_function",
+      "attendance_function",
+      "attendance_job_function",
+      "attendance_muster_function",
+      "authorized_portal_function"
+    ],
+    "ignore": [
+      "**/node_modules/**",
+      "**/package-lock.json",
+      "**/test/**",
+      "**/tests/**",
+      "**/*.test.js",
+      "**/*.spec.js",
+      "**/coverage/**",
+      "**/.git/**",
+      "**/logs/**",
+      "**/*.log"
+    ],
+    "source": "functions"
+  },
+  "client": {
+    "source": "app",
+    "plugin": "zcatalyst-cli-plugin-react",
+    "ignore": [
+      "**/node_modules/**",
+      "**/package-lock.json",
+      "**/test/**",
+      "**/tests/**",
+      "**/*.test.js",
+      "**/*.spec.js",
+      "**/coverage/**",
+      "**/.git/**",
+      "**/logs/**",
+      "**/*.log"
+    ]
+  }
+}
